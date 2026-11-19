@@ -143,7 +143,7 @@ $size = (Get-Item -LiteralPath $dstExe).Length
 $signature = $null
 $repoRoot = Split-Path -Parent $root   # publish.ps1 лежит в dist\, ключ и подписант — в корне репозитория
 $privKey = Join-Path $repoRoot "config\netmon\update-private.key"
-$signer = Join-Path $repoRoot "tools\netmon_cpp\netmon.exe"
+$signer = $srcExe   # подписывает сам публикуемый образ (он уже умеет update sign)
 if ((Test-Path -LiteralPath $privKey) -and (Test-Path -LiteralPath $signer)) {
     $signature = (& $signer --cli update sign $dstExe $privKey 2>&1 | Select-Object -First 1)
     if ($signature -and ($signature -notmatch "^[A-Za-z0-9+/=]+$")) {
