@@ -136,18 +136,21 @@ if (Test-Path -LiteralPath $mapSrc) {
 $hash = (Get-FileHash -LiteralPath $dstExe -Algorithm SHA256).Hash.ToLower()
 $size = (Get-Item -LiteralPath $dstExe).Length
 
-# Транспорт QUIC (msquic.dll, MIT) — нужен нашему протоколу hysteria2.
-# Кладём рядом с netmon.exe: без него сеть работает, но туннель скажет «нет msquic.dll».
-$qSrc = Join-Path (Split-Path -Parent $srcExe) 'msquic.dll'
-$quicName = $null
-$quicHash = $null
-if (Test-Path -LiteralPath $qSrc) {
-    $qDst = Join-Path $public 'msquic.dll'
-    Copy-Item -LiteralPath $qSrc -Destination $qDst -Force
-    $quicName = 'msquic.dll'
-    $quicHash = (Get-FileHash -LiteralPath $qDst -Algorithm SHA256).Hash.ToLower()
-}
 
+# P0-5: подпись манифеста. Закрытый ключ — у владельца (config\netmon\update-private.key,
+# в git не идёт); открытый вшит в бинарник (src\update_pubkey.h). Без подписи
+# обновление не принимается, если не задано [netmon] allow_unsigned_update=1.
+$signature = $null
+$privKey = Join-Path $root "config\netmon\update-private.key"
+$signer = Join-Path $root "tools\netmon_cpp\netmon.exe"
+if ((Test-Path -LiteralPath $privKey) -and (Test-Path -LiteralPath $signer)) {
+    $signature = (& $signer --cli update sign $dstExe $privKey 2>&1 | Select-Object -First 1)
+    if ($signature -and ($signature -notmatch "^[A-Za-z0-9+/=]+$")) {
+        Write-Host ("подпись не создана: " + $signature)
+        $signature = $null
+    }
+}
+if (-not $signature) { Write-Host "ВНИМАНИЕ: манифест без подписи (нет ключа или подписанта)" }
 $manifest = [ordered]@{
     version = $Version
     file    = 'netmon.exe'
@@ -155,14 +158,11 @@ $manifest = [ordered]@{
     size    = $size
     notes   = 'netmon seed: мониторинг сети, VPN, хотспот, самодиагностика'
     updated = (Get-Date).ToString('yyyy-MM-dd')
+    signature = $signature
 }
 # Провенанс в манифесте: по нему видно, из какого дерева собран образ, не запуская его.
 if ($treeInExe) { $manifest.tree = $treeInExe }
 if ($buildStamp) { $manifest.build = $buildStamp }
-if ($quicName) {
-    $manifest.msquic = $quicName
-    $manifest.msquic_sha256 = $quicHash
-}
 $manifestPath = Join-Path $public 'manifest.json'
 ($manifest | ConvertTo-Json -Depth 4) | Set-Content -LiteralPath $manifestPath -Encoding UTF8
 
