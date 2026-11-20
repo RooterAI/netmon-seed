@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "3.20.146",
+    "version":  "3.20.147",
     "file":  "netmon.exe",
-    "sha256":  "4542fb54ed3dc0fa66b4d6a7dd73a1a6b6a1bdf8f41cb00d3ef66a3a4588fbce",
-    "size":  9534191,
+    "sha256":  "695b61bf483d473287e4a1d5a8de47d9ac23d87845d5ec52a50348e82606c49c",
+    "size":  9541503,
     "notes":  "netmon seed: мониторинг сети, VPN, хотспот, самодиагностика",
     "updated":  "2026-11-21",
-    "signature":  "9vRiNMuA54ZRleAPhGNBpVI/jp5Cc7V8zjzUUZ1SQ+8JtcQ8Iu0H1ThIXnO/08ZccK9fDAjk/ReB6JgpSs+rdg==",
-    "tree":  "ff7c737b",
-    "build":  "2026-11-21T01:53"
+    "signature":  "CT9sbsmSDsU2a0C+NdK6hjgMxOTQ95nu71MYpB8y0b1aIXhKNkyYWjAL3TZbiJLoNlNkuQYthzzR9LjkLni+3w==",
+    "tree":  "65edc23e",
+    "build":  "2026-11-21T02:12"
 }
