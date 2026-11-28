@@ -1,0 +1,107 @@
+﻿{
+    "schema":  1,
+    "kind":  "lt-selftest",
+    "id":  "2fcb6d3c-ab9b-4d2f-9278-baf8b7659fd0",
+    "node":  "LT001",
+    "harness":  "Invoke-LtSelfTest.ps1",
+    "harness_version":  "2",
+    "started":  "2026-11-28T21:36:06.5662554+03:00",
+    "finished":  "2026-11-28T21:44:59.7309673+03:00",
+    "duration_sec":  533,
+    "result":  "PASS",
+    "fatal":  "",
+    "manifest":  {
+                     "version":  "3.20.292",
+                     "sha256":  "ebf72f38f17392120740c918cd2664cfefaf3aab59af97ad4861bbe756dd21a2",
+                     "signature":  "uGtJQiXsYzcnAgJeBjEu1fLZ2OnpSb4IgJN9Giotu4rUGe/YGC5Q13qcsxy4MUvLCMv0RJp3VqGguBcksnAZSw=="
+                 },
+    "binary_sha256":  "ebf72f38f17392120740c918cd2664cfefaf3aab59af97ad4861bbe756dd21a2",
+    "modes_total":  8,
+    "modes_passed":  8,
+    "modes":  [
+                  {
+                      "id":  "M1",
+                      "name":  "TUN on, proxy off",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "setup exit 1"
+                  },
+                  {
+                      "id":  "M2",
+                      "name":  "TUN on, proxy on (PAC)",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  ""
+                  },
+                  {
+                      "id":  "M3",
+                      "name":  "TUN off, proxy on",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  ""
+                  },
+                  {
+                      "id":  "M4",
+                      "name":  "TUN off, proxy off",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  ""
+                  },
+                  {
+                      "id":  "M5",
+                      "name":  "VPN profile (if any)",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "setup exit 1"
+                  },
+                  {
+                      "id":  "M6",
+                      "name":  "relay NMPT probe",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  ""
+                  },
+                  {
+                      "id":  "M7",
+                      "name":  "relay mux fallback",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  ""
+                  },
+                  {
+                      "id":  "M8",
+                      "name":  "selfdiag in current mode",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  ""
+                  }
+              ],
+    "probes_ok":  64,
+    "probes_total":  64,
+    "selfdiag":  {
+                     "fail":  0,
+                     "warn":  0
+                 },
+    "av":  {
+               "verdict":  "clean",
+               "evidence":  "C:\\netmon-test\\av\\ebf72f38-lt-download-20261128-213528.json",
+               "engine":  "1.1.26100.4",
+               "signature":  "1.463.506.0",
+               "policy":  "no-exclusions; scan of exact bytes required"
+           },
+    "thresholds":  {
+                       "duration_sec":  300,
+                       "probes_total":  30,
+                       "probes_ok_ratio":  0.9,
+                       "modes_all":  true,
+                       "av_clean":  true
+                   }
+}
