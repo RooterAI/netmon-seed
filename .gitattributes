@@ -1,0 +1,6 @@
+# Канал обновлений: артефакты публикуются байт-в-байт.
+# Подпись (ECDSA) считается по netmon.exe, а SHA256SUMS сверяется с файлами,
+# поэтому нормализация переводов строк тут недопустима.
+public/netmon.exe     binary
+public/netmon.exe.map binary
+public/wintun.dll     binary

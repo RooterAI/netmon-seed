@@ -1,0 +1,23 @@
+{
+  "version": "3.20.300-linux.1",
+  "channel": "linux",
+  "tree": "d5e6bff2",
+  "build": "2026-12-03T06:10",
+  "files": [
+    {
+      "name": "netmon-ai-proxyd",
+      "sha256": "49254cb57e8398774330ec3a8b3696da91730febf352f39182e4108534e1b201",
+      "size": 326688
+    },
+    {
+      "name": "netmon-core-full",
+      "sha256": "af32052e930509d69f8573f920b04ef801a7e4db6a39c52dec83cf7abd4bbbb6",
+      "size": 1721496
+    },
+    {
+      "name": "netmon-core-linux",
+      "sha256": "2dd4fda37efe4f390a8c492946585284805512fdf296d8304450a59908b4ab4d",
+      "size": 720840
+    }
+  ]
+}
