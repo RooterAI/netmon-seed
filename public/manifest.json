@@ -1,22 +1,11 @@
 {
-  "version": "3.20.309",
+  "version": "3.20.310",
   "file": "netmon.exe",
-  "exe": "netmon.exe",
-  "platform": "windows",
-  "arch": "x64",
-  "sha256": "efea25f70cc1676d082395bdd4485f65db13527d003f8e30bb0406cc4c3311a7",
-  "size": 15027193,
-  "tree": "44f23d46",
-  "build": "2026-12-04T14:55",
-  "notes": "P-106: the SOCKS app socket read timeout is 200s (above the 180s API floor) instead of 60s, so a silent API/LLM wait is closed by the stream policy, not by the socket; NMPT adaptive lifecycle unchanged",
-  "signature": "92Ev8Y+sM0XMHjCheIx09BQZw30li4t5s+pFz0gHLXvFokgYYHEeK6gyg3H29iREv5NlYk/DNixHw8+4NqQqDg==",
-  "signature_alg": "ecdsa-p256",
-  "signature_note": "BCrypt ECDSA P-256 over SHA-256 of the file",
-  "signed_by": "config/netmon/update-private.key",
-  "signed_at": "2026-12-04T11:56:42Z",
-  "wintun": {
-    "file": "wintun.dll",
-    "sha256": "e5da8447dc2c320edc0fc52fa01885c103de8c118481f683643cacc3220dafce",
-    "size": 427552
-  }
+  "sha256": "be5f4e7a5ff53923e1f9036cf8f416e3725118bda46556cf61aa9007639e02a4",
+  "size": 15609594,
+  "notes": "netmon seed: мониторинг сети, VPN, хотспот, самодиагностика",
+  "updated": "2026-12-04",
+  "signature": "ydTJyAPCWCv0Wk2LinxAl3Pwtu2MHG7hMPXlMiWs48XBZc+dcgEZMtels8Ctefk4C9gFoMh7dm79aDz2kv5sxQ==",
+  "tree": "4e3ee8d1",
+  "build": "2026-12-04T20:59"
 }
