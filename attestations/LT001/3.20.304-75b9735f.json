@@ -1,0 +1,124 @@
+﻿{
+    "schema":  1,
+    "kind":  "lt-selftest",
+    "id":  "5bf9a005-d94e-47f4-abca-8b1086a84de2",
+    "node":  "LT001",
+    "harness":  "Invoke-LtSelfTest.ps1",
+    "harness_version":  "4",
+    "started":  "2026-12-04T09:11:29.8464514+03:00",
+    "finished":  "2026-12-04T09:20:04.8240974+03:00",
+    "duration_sec":  515,
+    "result":  "PASS",
+    "fatal":  "",
+    "manifest":  {
+                     "version":  "3.20.304",
+                     "sha256":  "75b9735f7c1363a826d490d98d81e128b74bd69cf6760f5a1837fa3f87384c2b",
+                     "signature":  "oXIonUlYtYhUfchqj4qbUn68ImjhLRBWCkiFaomXDWJAsCKWOfTtFD4s6rzJRt2+1Pt9thbH+ZUjv4nNODwyMQ=="
+                 },
+    "binary_sha256":  "75b9735f7c1363a826d490d98d81e128b74bd69cf6760f5a1837fa3f87384c2b",
+    "modes_total":  8,
+    "modes_applicable":  7,
+    "modes_passed":  7,
+    "modes_skipped":  [
+                          {
+                              "id":  "M5",
+                              "name":  "VPN profile (if any)",
+                              "reason":  "vpn-connect-failed",
+                              "setup_exit":  1
+                          }
+                      ],
+    "modes":  [
+                  {
+                      "id":  "M1",
+                      "name":  "TUN on, proxy off",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "setup exit 1",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=running/187684 route=0"
+                  },
+                  {
+                      "id":  "M2",
+                      "name":  "TUN on, proxy on (PAC)",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=running/187684 route=0"
+                  },
+                  {
+                      "id":  "M3",
+                      "name":  "TUN off, proxy on",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=off route=0"
+                  },
+                  {
+                      "id":  "M4",
+                      "name":  "TUN off, proxy off",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "setup exit ",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=off route=0"
+                  },
+                  {
+                      "id":  "M5",
+                      "name":  "VPN profile (if any)",
+                      "verdict":  "NA",
+                      "probes_ok":  0,
+                      "probes_total":  0,
+                      "note":  "na: vpn-connect-failed (setup exit 1)",
+                      "plane":  ""
+                  },
+                  {
+                      "id":  "M6",
+                      "name":  "relay NMPT probe",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=off route=0"
+                  },
+                  {
+                      "id":  "M7",
+                      "name":  "relay mux fallback",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=off route=0"
+                  },
+                  {
+                      "id":  "M8",
+                      "name":  "selfdiag in current mode",
+                      "verdict":  "PASS",
+                      "probes_ok":  8,
+                      "probes_total":  8,
+                      "note":  "",
+                      "plane":  "core=up/187684 gateway=up pac=200/5107 tun=off route=0"
+                  }
+              ],
+    "probes_ok":  56,
+    "probes_total":  56,
+    "selfdiag":  {
+                     "fail":  0,
+                     "warn":  0
+                 },
+    "av":  {
+               "verdict":  "clean",
+               "evidence":  "C:\\netmon-test\\av\\75b9735f-lt-download-20261204-085743.json",
+               "engine":  "1.1.26100.4",
+               "signature":  "1.463.592.0",
+               "policy":  "no-exclusions; scan of exact bytes required"
+           },
+    "thresholds":  {
+                       "duration_sec":  300,
+                       "probes_total":  30,
+                       "probes_ok_ratio":  0.9,
+                       "modes_all":  true,
+                       "av_clean":  true
+                   }
+}
