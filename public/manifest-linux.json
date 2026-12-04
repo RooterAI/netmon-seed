@@ -1,15 +1,15 @@
 {
-  "version": "3.20.305-linux.1",
-  "tree": "54770812",
+  "version": "3.20.306-linux.1",
+  "tree": "e6b89e13",
   "files": [
     {
       "name": "netmon-core-full",
-      "sha256": "19e6542e0ff73cf4085d27f74fc3db6fd700f4fb17890ea541cb52c0444022ee",
+      "sha256": "15726674c2bd2be1c38afe78a7fdb60e5aca5a61d66f353a2f3262306d74a8f3",
       "size": 2658880
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "9fb62140405af3c996c03ce83b29fe7245d06fc3f9879dc38b14ee36dea4a4c1",
+      "sha256": "2522d3ad948f612ad50818c95418401428ef564eeeb6790a0f13c25ebcb95524",
       "size": 1619456
     },
     {
