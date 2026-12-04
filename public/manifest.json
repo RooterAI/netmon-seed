@@ -1,11 +1,11 @@
 {
-  "version": "3.20.310",
+  "version": "3.20.311",
   "file": "netmon.exe",
-  "sha256": "be5f4e7a5ff53923e1f9036cf8f416e3725118bda46556cf61aa9007639e02a4",
-  "size": 15609594,
-  "notes": "netmon seed: мониторинг сети, VPN, хотспот, самодиагностика",
+  "sha256": "91e6058562db5f0d5477b4520df631f1b15d8fa4621ece85c46753929fde6bb2",
+  "size": 15610235,
+  "notes": "P-107: NMPT OPEN retransmit 250/500/1000 ms (max 3) inside the existing 2500 ms budget; duplicate OPEN stays idempotent on the server; DATA/ACK/FIN unchanged. Measured 300 OPEN at 5% UDP loss: 0 \"server did not answer\" vs 71 on 3.20.310",
   "updated": "2026-12-04",
-  "signature": "ydTJyAPCWCv0Wk2LinxAl3Pwtu2MHG7hMPXlMiWs48XBZc+dcgEZMtels8Ctefk4C9gFoMh7dm79aDz2kv5sxQ==",
-  "tree": "4e3ee8d1",
-  "build": "2026-12-04T20:59"
+  "signature": "KPjmEKMEPVlHyPtwXvMihTT0h91z9364ny0zdFUJ6w+kaPXtRonDFU9nZxRG4+V6Sf/cmkNXEnF7wZVGkjQ97A==",
+  "tree": "6e4866f0",
+  "build": "2026-12-04T23:33"
 }
