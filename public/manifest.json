@@ -1,11 +1,12 @@
 {
-  "version": "3.20.311",
+  "version": "3.20.312",
   "file": "netmon.exe",
-  "sha256": "91e6058562db5f0d5477b4520df631f1b15d8fa4621ece85c46753929fde6bb2",
-  "size": 15610235,
-  "notes": "P-107: NMPT OPEN retransmit 250/500/1000 ms (max 3) inside the existing 2500 ms budget; duplicate OPEN stays idempotent on the server; DATA/ACK/FIN unchanged. Measured 300 OPEN at 5% UDP loss: 0 \"server did not answer\" vs 71 on 3.20.310",
-  "updated": "2026-12-04",
-  "signature": "KPjmEKMEPVlHyPtwXvMihTT0h91z9364ny0zdFUJ6w+kaPXtRonDFU9nZxRG4+V6Sf/cmkNXEnF7wZVGkjQ97A==",
-  "tree": "6e4866f0",
-  "build": "2026-12-04T23:33"
+  "sha256": "79d03fabd2c4123aaf04804d28c847ee40a4074ece7caba10e13eb508554cd53",
+  "size": 16995500,
+  "notes": "P-142..P-155: core handle node <name> verify (shoulder proof), node <name> reset confirm + scenarios node-reset/node-reinstall, core self-install replaces a live image (StopOwnHolders + rename), engine picks a free SOCKS port and takes its singleton mutex on the ACTUAL port, core start evicts a foreign owner of the entry/PAC ports and names the pid when rights are missing, monitor-on verifies real HTTPS traffic and rolls the PAC back if it does not flow, helper roles run from the calling installation, verify reports node_mismatch for NAT exits; relay: service targets @ping/@egress are no longer rejected by the port>0 gate",
+  "updated": "2026-12-09",
+  "signature": "QWJ6oc3ksnd9Sj83qf+YMhzZ5HRZYqJK+214JUlDn6oyRNk3Em3XjlZ9BlFBiKqkNK5S1ACnxF2ZYjtQPBqQAQ==",
+  "tree": "5aa5e246",
+  "build": "2026-12-09T03:16"
 }
+
