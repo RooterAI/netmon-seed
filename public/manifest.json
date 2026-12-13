@@ -1,12 +1,22 @@
 {
-  "version": "3.20.312",
+  "version": "3.20.360",
   "file": "netmon.exe",
-  "sha256": "79d03fabd2c4123aaf04804d28c847ee40a4074ece7caba10e13eb508554cd53",
-  "size": 16995500,
-  "notes": "P-142..P-155: core handle node <name> verify (shoulder proof), node <name> reset confirm + scenarios node-reset/node-reinstall, core self-install replaces a live image (StopOwnHolders + rename), engine picks a free SOCKS port and takes its singleton mutex on the ACTUAL port, core start evicts a foreign owner of the entry/PAC ports and names the pid when rights are missing, monitor-on verifies real HTTPS traffic and rolls the PAC back if it does not flow, helper roles run from the calling installation, verify reports node_mismatch for NAT exits; relay: service targets @ping/@egress are no longer rejected by the port>0 gate",
-  "updated": "2026-12-09",
-  "signature": "QWJ6oc3ksnd9Sj83qf+YMhzZ5HRZYqJK+214JUlDn6oyRNk3Em3XjlZ9BlFBiKqkNK5S1ACnxF2ZYjtQPBqQAQ==",
-  "tree": "5aa5e246",
-  "build": "2026-12-09T03:16"
+  "exe": "netmon.exe",
+  "platform": "windows",
+  "arch": "x64",
+  "sha256": "e65a81589aa7abfa1b230e2251f802eba0f6591d6abe3d8a8bac9947646f3376",
+  "size": 17715156,
+  "tree": "dc6b245f",
+  "build": "2026-12-13T05:09",
+  "notes": "D-138: struct Mux had no destructor at all, so destroying a multiplexer never closed its root socket; pool is capped at 4, so the previous \"stuck in pool\" explanation covered at most 4 sockets while every reconnect lost one fd (46965 CLOSE_WAIT at ~1800/s). ~Mux now closes root on any destruction path, MuxReader calls MuxKill first and clears streams, MuxSend guards a null root. Observability: relay::MuxPoolSize and the mux pool|leakcheck CLI verb. Windows A/B: old leaks 1 CLOSE_WAIT, new 0 (3/3 runs).",
+  "signature": "PNdWfTPg4hOAQebu7T4ScnjHRP/Pkhex4rfXHC1hPZ+GRG0Fwmz4jAjMCMvPciMMYzVlExJNUF3d+jKotHGaiA==",
+  "signature_alg": "ecdsa-p256",
+  "signature_note": "BCrypt ECDSA P-256 over SHA-256 of the file",
+  "signed_by": "config/netmon/update-private.key",
+  "signed_at": "2026-12-13T02:09:40Z",
+  "wintun": {
+    "file": "wintun.dll",
+    "sha256": "e5da8447dc2c320edc0fc52fa01885c103de8c118481f683643cacc3220dafce",
+    "size": 427552
+  }
 }
-
