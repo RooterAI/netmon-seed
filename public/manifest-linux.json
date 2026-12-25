@@ -1,23 +1,23 @@
 {
-  "version": "3.20.571-linux.1",
+  "version": "3.20.572-linux.1",
   "platform": "linux",
-  "tree": "d7d1dfe9",
+  "tree": "44880e3e",
   "files": [
     {
       "name": "netmon-core-full",
       "size": 11645792,
-      "sha256": "ee243480559ce4f030dbb839e5d7f8aa221a3819ed611691f076a3241f31933b"
+      "sha256": "4ecb57f943761687535aad4ae68fa5493f70f2d01a11e26f666e536e7d46d030"
     },
     {
       "name": "netmon-core-linux",
       "size": 2328032,
-      "sha256": "1a297c62791ae7d1c0f2d9562ecd7c267593dc45767b5d1d6d644c583151f60f"
+      "sha256": "3476776ddbcc0f2da6fdbc0778c8f95cc31fb4474a26c3938b35b978aaa1c7a5"
     },
     {
       "name": "netmon-ai-proxyd",
       "size": 902600,
-      "sha256": "80be49f53731003f40954dfee426e560c0c88832d4fbe146af0762806c8dc826"
+      "sha256": "11205b902e7bfb52063fa4ed957766b0dc55c952ff112bf648349181599d9f1e"
     }
   ],
-  "notes": "оба ядра и AI-прокси из дерева 3.20.571 (tree d7d1dfe9)"
+  "notes": "оба ядра и AI-прокси из дерева 3.20.572 (tree 44880e3e)"
 }
