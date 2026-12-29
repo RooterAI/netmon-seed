@@ -1,7 +1,7 @@
 {
   "version": "3.20.579-linux.1",
   "platform": "linux",
-  "tree": "0a09903d",
+  "tree": "dcaee71c",
   "files": [
     {
       "name": "netmon-core-full",
@@ -19,5 +19,5 @@
       "size": 902600
     }
   ],
-  "notes": "оба ядра и AI-прокси из дерева 3.20.579 (tree 0a09903d)"
+  "notes": "оба ядра и AI-прокси из дерева 3.20.579 (tree dcaee71c)"
 }
