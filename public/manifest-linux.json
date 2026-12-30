@@ -1,23 +1,23 @@
 {
-  "version": "3.20.600-linux.1",
+  "version": "3.20.601-linux.1",
   "platform": "linux",
-  "tree": "92cb6ae1",
+  "tree": "f6ef953d",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "195031703dea18d0ddf0c376354947fe3efd0bae615e91b1d0b0a9444263ce53",
+      "sha256": "9b21f4df79a13cc7e67a82013c2a1dc210cef2f558cbfd39a2bc99e0ec502ee4",
       "size": 902352
     },
     {
       "name": "netmon-core-full",
-      "sha256": "d6edf6bc7c3f635eddff932c925911cdd01fa3918b036c120d0fd48262792247",
-      "size": 11948320
+      "sha256": "253a567015e4e1a96396b027aaa62970d53ebd0c229dce15481f5e1333ca4513",
+      "size": 11982824
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "7782e54854665143e874339dd6280ea5299fb9409b65a111e5b9ff33fa17ba74",
+      "sha256": "db4ac8def826a1c11552c4b1ff870e957f88e3ba21fd75926364b8086707c8d4",
       "size": 2387688
     }
   ],
-  "notes": "оба ядра и AI-прокси из дерева 3.20.600 (Linux static/full)"
+  "notes": "оба ядра и AI-прокси из дерева 3.20.601 (Linux static/full), R9 transport policy/epoch sync"
 }
