@@ -1,23 +1,23 @@
 {
-  "version": "3.20.607-linux.1",
+  "version": "3.20.608-linux.1",
   "platform": "linux",
-  "tree": "c817c493",
+  "tree": "5d25bdaa",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "b1fedbdf498d1dcd9524ef8acc34f9f0d1a5f8882567e73b0c8646914d4e74bd",
+      "sha256": "0392c445845c15de869b22246f2f9440bcb44570a6967e38489547b4b5fcb52d",
       "size": 906960
     },
     {
       "name": "netmon-core-full",
-      "sha256": "be6b0980ce5ad53690688a7a8b2b252756a0b05accd3ad9dcc892f98bfd938c3",
-      "size": 12129368
+      "sha256": "6cf8ffe56c2ec2132515d148b2004543028ce5f49cb7b22a7fbb05c77b87d001",
+      "size": 12133704
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "6c0e326873a419ad0939c8e47a4173b97bb61ff7d398cba1b86a7a03174f559b",
+      "sha256": "392c6dc729dc5ade5b93b8ef58c0e6d99ae665b9d58584e263b41e6da6fcb6c6",
       "size": 2453368
     }
   ],
-  "notes": "Linux ядра и AI-прокси 3.20.607: R1 TUN E2E NMT1 + live exit witness + embedded verifier + R9 policy/epoch sync"
+  "notes": "Linux ядра и AI-прокси 3.20.608: R1 TUN E2E NMT1 + live witness + embedded verifier + R9 policy/epoch sync + NMPU carrier token NMK1/NMC2"
 }
