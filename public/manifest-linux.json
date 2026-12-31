@@ -1,23 +1,23 @@
 {
-  "version": "3.20.610-linux.1",
+  "version": "3.20.611-linux.1",
   "platform": "linux",
-  "tree": "9cf62b5d",
+  "tree": "58b8b2fa",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "a629d8839079a08f5d96e4ea9b9151e83e0b24430025b6b7e9483b7eee44efbc",
+      "sha256": "c3361bafa7ff2117f14609d4d865461c2281c32954da0a4c5b6c61294416155a",
       "size": 906960
     },
     {
       "name": "netmon-core-full",
-      "sha256": "b3475dbaccbd920b66e2aacadd89b499601179d7f9758d1128e9ed2e2a15f28f",
-      "size": 12271232
+      "sha256": "99b49d046f47729716b80de625f5812005c4e7721cb784cfb86fc11b2ecf8e7b",
+      "size": 12279568
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "f768b89630c8ce8cdbb31ed53eb1b3255868dad191c6044204e113d651cac903",
-      "size": 2463736
+      "sha256": "e6f44c8b5d6f37c3434168df1730f211ab393e4135e9303fa217a823d45ea22d",
+      "size": 2472064
     }
   ],
-  "notes": "Linux ядра и AI-прокси 3.20.610: взаимная аттестация окружения узлов (env-attest: Ed25519 challenge/attest/verdict + TPM hardware root) и встроенный верификатор R12"
+  "notes": "Linux ядра и AI-прокси 3.20.611: взаимная аттестация окружения узлов (env-attest) с переносимой проверкой TPM RSA-2048 BCRYPT_RSAKEY_BLOB (24-байтный заголовок) на Linux и встроенный verifier R12"
 }
