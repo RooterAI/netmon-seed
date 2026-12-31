@@ -1,23 +1,23 @@
 {
-  "version": "3.20.608-linux.1",
+  "version": "3.20.609-linux.1",
   "platform": "linux",
-  "tree": "5d25bdaa",
+  "tree": "738e2b00",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "0392c445845c15de869b22246f2f9440bcb44570a6967e38489547b4b5fcb52d",
+      "sha256": "31a21b68a76eba9e49600095e1c90dcd2b20ecc1cf27ccfac4518a97c52b7901",
       "size": 906960
     },
     {
       "name": "netmon-core-full",
-      "sha256": "6cf8ffe56c2ec2132515d148b2004543028ce5f49cb7b22a7fbb05c77b87d001",
-      "size": 12133704
+      "sha256": "cd14bff0f65f79c0b30c0b406c7242902fae50df09450a0f9e2830b66ccb3d3f",
+      "size": 12133512
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "392c6dc729dc5ade5b93b8ef58c0e6d99ae665b9d58584e263b41e6da6fcb6c6",
+      "sha256": "30b9e1612c7ab8168aa5baf935f4cbb217a4072e54dd19df797cbe970574818c",
       "size": 2453368
     }
   ],
-  "notes": "Linux ядра и AI-прокси 3.20.608: R1 TUN E2E NMT1 + live witness + embedded verifier + R9 policy/epoch sync + NMPU carrier token NMK1/NMC2"
+  "notes": "Linux ядра и AI-прокси 3.20.609: R1 TUN E2E NMT1 + NMPU carrier token NMK1/NMC2 + canonical policy applied source + embedded verifier"
 }
