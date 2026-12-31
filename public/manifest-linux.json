@@ -1,23 +1,23 @@
 {
-  "version": "3.20.609-linux.1",
+  "version": "3.20.610-linux.1",
   "platform": "linux",
-  "tree": "738e2b00",
+  "tree": "9cf62b5d",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "31a21b68a76eba9e49600095e1c90dcd2b20ecc1cf27ccfac4518a97c52b7901",
+      "sha256": "a629d8839079a08f5d96e4ea9b9151e83e0b24430025b6b7e9483b7eee44efbc",
       "size": 906960
     },
     {
       "name": "netmon-core-full",
-      "sha256": "cd14bff0f65f79c0b30c0b406c7242902fae50df09450a0f9e2830b66ccb3d3f",
-      "size": 12133512
+      "sha256": "b3475dbaccbd920b66e2aacadd89b499601179d7f9758d1128e9ed2e2a15f28f",
+      "size": 12271232
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "30b9e1612c7ab8168aa5baf935f4cbb217a4072e54dd19df797cbe970574818c",
-      "size": 2453368
+      "sha256": "f768b89630c8ce8cdbb31ed53eb1b3255868dad191c6044204e113d651cac903",
+      "size": 2463736
     }
   ],
-  "notes": "Linux ядра и AI-прокси 3.20.609: R1 TUN E2E NMT1 + NMPU carrier token NMK1/NMC2 + canonical policy applied source + embedded verifier"
+  "notes": "Linux ядра и AI-прокси 3.20.610: взаимная аттестация окружения узлов (env-attest: Ed25519 challenge/attest/verdict + TPM hardware root) и встроенный верификатор R12"
 }
