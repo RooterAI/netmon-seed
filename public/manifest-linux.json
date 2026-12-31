@@ -1,23 +1,23 @@
 {
-  "version": "3.20.603-linux.1",
+  "version": "3.20.604-linux.1",
   "platform": "linux",
-  "tree": "39c8299e",
+  "tree": "1b0d8ec1",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "3ff3cd444c09f612e0e8465023fe645e35cfb26a8f61051f34ef2d5f5a8f2c98",
+      "sha256": "1d75d539ff733a239b4af9026686eb0db2d7c71bd80f6a48ff4eab86698cabb9",
       "size": 906960
     },
     {
       "name": "netmon-core-full",
-      "sha256": "a02790ba29e261f844d18496686438b70bad4eed9fd6d2e50febf0d85766abfa",
+      "sha256": "79a34835154b414172c660fc9c4b9d7a03fbe5065a3322c754dd51893a91360c",
       "size": 12121136
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "f1b66a3780dd1d68e98b0beada3dee6e06a0d5eb33d9e2cc74c7e569e985f299",
+      "sha256": "ebea628b2f87a05e681cb39660083d93252bd98583c75c190864826b5846f822",
       "size": 2453368
     }
   ],
-  "notes": "Linux ядра и AI-прокси 3.20.603: R1 TUN E2E NMT1 на exit/server + embedded verifier (tun_e2e witness) + R9 policy/epoch sync"
+  "notes": "Linux ядра и AI-прокси 3.20.604: R1 TUN E2E NMT1 на exit/server + embedded verifier (tun_e2e witness) + R9 policy/epoch sync"
 }
