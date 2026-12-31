@@ -1,23 +1,23 @@
 {
-  "version": "3.20.612-linux.1",
+  "version": "3.20.613-linux.1",
   "platform": "linux",
-  "tree": "8ae53d6b",
+  "tree": "14adfeda",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "0fd0cbfabd0e9530479ea64c1c717d6c14766f8e3b0e4e11cc46dfd97894a822",
+      "sha256": "8f49c9bdd0e0b15dbb5d49899c7dabbf2b821df1aa1635e3792243c1576b96a7",
       "size": 906960
     },
     {
       "name": "netmon-core-full",
-      "sha256": "3a0ae3660f76e5ef2555a47ea11298ff224e42620e9a0bfda47fbf25e1cef299",
-      "size": 12279752
+      "sha256": "7069200bea6e91e4a68030f0f43f32a360e810a3e5b538a249e877b213a4ce32",
+      "size": 12299104
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "57106dbaadbd0bc802216964124330846b95b0af946281b4d25e9238bb47d9c0",
+      "sha256": "0f7df908936dfd7204b6a72ee368c3f48eedb948807b1392b0f25f73dc49c6ec",
       "size": 2472064
     }
   ],
-  "notes": "Linux ядра и AI-прокси 3.20.612: взаимная аттестация окружения узлов (env-attest) с исправленным refresh (отвеченный challenge не блокирует следующий цикл), переносимой проверкой TPM RSA-2048 на Linux и встроенным verifier R12"
+  "notes": "Linux ядра и AI-прокси 3.20.613: DAG-пин TPM-ключа (hw_bindings, NM-HW-BIND/1), env-attest mutual attestation + verifier R12"
 }
