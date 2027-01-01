@@ -1,23 +1,23 @@
 {
-  "version": "3.20.616-linux.1",
+  "version": "3.20.617-linux.1",
   "platform": "linux",
-  "tree": "07225807",
+  "tree": "ccff2b91",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "2173220379babfd1e2f62ac23ebfba9df0624b1e4ebb42ec8a478c00a303e3bd",
+      "sha256": "29d89629ea45b6017e103292f44ad4ff6cc7329789705d5182203ee0a409da21",
       "size": 801160
     },
     {
       "name": "netmon-core-full",
-      "sha256": "d5fe9487aa65adde0214f6e1be7afce0bd41467d529bd093852f449d6d12fb10",
+      "sha256": "816cb458b89fdc232aef4dbfe2b2888490c743867a3487e011ecdc4d3353dedd",
       "size": 11122896
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "a0f0023a065999ffcaf094660b224344f58ef5164c5a4ff804a47bb25ef3dd2f",
+      "sha256": "cd88e3b3247df112d57f5bb8173f6e5b452e00a21f2443fa6473be1be3dd70f1",
       "size": 2193968
     }
   ],
-  "notes": "Linux core and AI proxy 3.20.616: DAG distributed storage remote full replica on reachable hub, disk-based distributed seeder bitmap, transient SHA-256 verified assembly"
+  "notes": "Linux core and AI proxy 3.20.617: DAG distributed storage remote full replica on reachable hub, physical-pinned Windows cluster data transfers, disk-based seeder bitmap, transient SHA-256 verified assembly"
 }
