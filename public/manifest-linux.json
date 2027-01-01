@@ -1,23 +1,23 @@
 {
-  "version": "3.20.614-linux.1",
+  "version": "3.20.615-linux.1",
   "platform": "linux",
-  "tree": "392527f3",
+  "tree": "2ff5cbef",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "6383e8ec1b4b3d5ea05a9c39af57709186efa0f35d962de3a4b1d1c8d7414f4d",
+      "sha256": "1e1467ff7a61a500f9e56515788f31670bb3d5e6023bc7c4a98072d622cd3f4f",
       "size": 801160
     },
     {
       "name": "netmon-core-full",
-      "sha256": "2e8cd816e4e4d56b7ede847e14470e460e1142f14ab5f8b260d81bb8654664c7",
-      "size": 11098320
+      "sha256": "f14c708e1e9449dc05aabd29f5a04aa29029280e356ef968b1197b1cd29a9953",
+      "size": 11122896
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "66cc4b9de7f21751ad1bd600cd1f8f62ad4d1278b903ddcd7bb8e0e325f0dece",
+      "sha256": "36a3962f4c5fc26b0b8b1e28b1d270a69f2f0f7a438bdeeb6d987048efb8267e",
       "size": 2193968
     }
   ],
-  "notes": "Linux core and AI proxy 3.20.614: DAG distributed storage data-distribute/data-assemble, owner full replica + striped chunks on shards, transient SHA-256 verified assembly"
+  "notes": "Linux core and AI proxy 3.20.615: DAG distributed storage with remote full replica on reachable hub (--full-node), striped shards, transient SHA-256 verified assembly"
 }
