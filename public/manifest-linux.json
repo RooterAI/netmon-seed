@@ -1,23 +1,23 @@
 {
-  "version": "3.20.615-linux.1",
+  "version": "3.20.616-linux.1",
   "platform": "linux",
-  "tree": "2ff5cbef",
+  "tree": "07225807",
   "files": [
     {
       "name": "netmon-ai-proxyd",
-      "sha256": "1e1467ff7a61a500f9e56515788f31670bb3d5e6023bc7c4a98072d622cd3f4f",
+      "sha256": "2173220379babfd1e2f62ac23ebfba9df0624b1e4ebb42ec8a478c00a303e3bd",
       "size": 801160
     },
     {
       "name": "netmon-core-full",
-      "sha256": "f14c708e1e9449dc05aabd29f5a04aa29029280e356ef968b1197b1cd29a9953",
+      "sha256": "d5fe9487aa65adde0214f6e1be7afce0bd41467d529bd093852f449d6d12fb10",
       "size": 11122896
     },
     {
       "name": "netmon-core-linux",
-      "sha256": "36a3962f4c5fc26b0b8b1e28b1d270a69f2f0f7a438bdeeb6d987048efb8267e",
+      "sha256": "a0f0023a065999ffcaf094660b224344f58ef5164c5a4ff804a47bb25ef3dd2f",
       "size": 2193968
     }
   ],
-  "notes": "Linux core and AI proxy 3.20.615: DAG distributed storage with remote full replica on reachable hub (--full-node), striped shards, transient SHA-256 verified assembly"
+  "notes": "Linux core and AI proxy 3.20.616: DAG distributed storage remote full replica on reachable hub, disk-based distributed seeder bitmap, transient SHA-256 verified assembly"
 }
